@@ -16,7 +16,7 @@ Site içeriği (yazılar, düzen, görseller) Kombinlik'e aittir. İzinsiz kopya
 
 ## Görseller
 
-Kapak görselleri yapay zekâ ile üretilmiştir ve gerçek ürünleri birebir yansıtmayabilir.
+Sitedeki görseller ilham amaçlıdır ve gerçek ürünleri birebir yansıtmayabilir.
 
 ## Dış bağlantılar ve ürünler
 

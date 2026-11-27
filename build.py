@@ -114,7 +114,7 @@ def video_block(raw):
         '<figure class="clip">'
         f'<video muted loop playsinline controls preload="none" poster="/videos/{name}.jpg" '
         f'aria-label="{esc(cap)}"><source src="/videos/{name}.mp4" type="video/mp4"></video>'
-        f'<figcaption>{esc(cap)} Bu video yapay zekâ ile üretilmiştir.</figcaption></figure>'
+        f'<figcaption>{esc(cap)}</figcaption></figure>'
     )
 
 
@@ -222,7 +222,7 @@ def footer():
 <nav aria-label="Kurumsal" class="footer-links">{pages}</nav>
 </div>
 <div class="wrap footer-note">
-<p>Bu sitedeki ürün bağlantıları satış ortaklığı bağlantısı olabilir. Kapak görselleri yapay zekâ ile üretilmiştir.</p>
+<p>Bu sitedeki ürün bağlantıları satış ortaklığı bağlantısı olabilir.</p>
 <p>© {datetime.date.today().year} {SITE_NAME}</p>
 </div>
 </footer>
@@ -310,7 +310,7 @@ def main():
 <h1>{esc(p['title'])}</h1>
 <p class="meta">{tr_date(p['date'])} · {p['minutes']} dk okuma</p>
 {disclosure}
-<figure class="cover"><img src="{p['img']}" width="1600" height="900" alt="{esc(p['alt'])}" fetchpriority="high"><figcaption>Kapak görseli yapay zekâ ile üretilmiştir.</figcaption></figure>
+<figure class="cover"><img src="{p['img']}" width="1600" height="900" alt="{esc(p['alt'])}" fetchpriority="high"></figure>
 {toc}
 <div class="prose">
 {p['html']}

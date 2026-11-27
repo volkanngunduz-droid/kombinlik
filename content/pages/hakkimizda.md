@@ -13,7 +13,6 @@ Dolabında ne olduğunu bilerek, doğru parçaları akıllıca seçerek şık g�
 ## Nasıl çalışıyoruz?
 
 - Yazılar güncel moda kaynakları ve gözlemlerle hazırlanır. Trend yazılarında kullandığımız kaynakları yazının sonunda belirtiriz.
-- Kapak görselleri yapay zekâ ile üretilmiştir. Bunu her yazıda ayrıca belirtiriz.
 - Bazı yazılarda ürün önerileri yer alır. Bu bağlantılar satış ortaklığı bağlantısı olabilir. Ayrıntılar için [Satış Ortaklığı Bildirimi](/satis-ortakligi-bildirimi/) sayfasına bakabilirsin.
 
 ## Bize ulaş
