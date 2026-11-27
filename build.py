@@ -104,6 +104,20 @@ def product_box(raw):
     )
 
 
+def video_block(raw):
+    # [[video: dosya-adi | açıklama]]  -> /videos/dosya-adi.mp4 ve /videos/dosya-adi.jpg (poster)
+    inner = raw.strip()[2:-2].split(":", 1)[1]
+    parts = [p.strip() for p in inner.split("|")]
+    name = parts[0]
+    cap = parts[1] if len(parts) > 1 else ""
+    return (
+        '<figure class="clip">'
+        f'<video muted loop playsinline controls preload="none" poster="/videos/{name}.jpg" '
+        f'aria-label="{esc(cap)}"><source src="/videos/{name}.mp4" type="video/mp4"></video>'
+        f'<figcaption>{esc(cap)} Bu video yapay zekâ ile üretilmiştir.</figcaption></figure>'
+    )
+
+
 def md(text):
     """Küçük markdown dönüştürücü. Dönüş: (html, h2_listesi, urun_var_mi)"""
     out, h2s, has_product = [], [], False
@@ -115,6 +129,8 @@ def md(text):
         if b.startswith("[[urun:"):
             out.append(product_box(b))
             has_product = True
+        elif b.startswith("[[video:"):
+            out.append(video_block(b))
         elif b.startswith("<"):
             out.append(b)
         elif b.startswith("## "):
@@ -238,6 +254,8 @@ def main():
         shutil.rmtree(OUT)
     os.makedirs(OUT)
     shutil.copytree(os.path.join(ROOT, "images"), os.path.join(OUT, "images"))
+    if os.path.isdir(os.path.join(ROOT, "videos")):
+        shutil.copytree(os.path.join(ROOT, "videos"), os.path.join(OUT, "videos"))
     for f in os.listdir(os.path.join(ROOT, "assets")):
         shutil.copy(os.path.join(ROOT, "assets", f), OUT)
 

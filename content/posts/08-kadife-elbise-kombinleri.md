@@ -21,6 +21,8 @@ Kadife, kışın en gösterişli kumaşlarından biri. Işığı güzel yansıt�
 
 [[urun: Kadife midi elbise | kadife midi elbise | Tek parça olarak giyilir, aksesuarla kolayca dönüşür.]]
 
+[[video: kadife-elbise-yuruyus | Zümrüt yeşili kadife midi elbise ile yürüyüş fikri.]]
+
 ## 6 kombin fikri
 
 ### 1. Kadife elbise ve ince topuklu bot

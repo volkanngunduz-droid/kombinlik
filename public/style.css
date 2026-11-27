@@ -134,3 +134,8 @@ form.contact textarea{min-height:150px;resize:vertical}
   .logo{font-size:28px}
 }
 @media (prefers-reduced-motion:reduce){.card .thumb img{transition:none}}
+
+/* video */
+.clip{margin:28px auto;max-width:360px;text-align:center}
+.clip video{width:100%;height:auto;border-radius:6px;background:var(--soft);display:block}
+.clip figcaption{font-size:.82rem;color:#6b6b6b;margin-top:8px}
