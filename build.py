@@ -15,8 +15,8 @@ OUT = os.path.join(ROOT, "public")
 SITE_NAME = "Kombinlik"
 SITE_URL = "https://kombinlik.com"          # alan adı kesinleşince değiştir
 TAGLINE = "Kombin fikirleri, sezon trendleri ve bütçe dostu moda rehberi"
-INSTAGRAM_URL = "https://www.instagram.com/kombinlikcom/"
-INSTAGRAM_HANDLE = "@kombinlikcom"
+INSTAGRAM_URL = "https://www.instagram.com/dukkanmodacom/"
+INSTAGRAM_HANDLE = "@dukkanmodacom"
 
 CATEGORIES = [
     ("kombin-rehberi", "Kombin Rehberi", "Parça parça kombin fikirleri: ne ile ne giyilir, hangi ortama ne yakışır."),
