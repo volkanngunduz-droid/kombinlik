@@ -174,6 +174,7 @@ def head(title, desc, path, image=None, noindex=False, extra=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(desc)}">
+<meta name="google-site-verification" content="RqmZwyaUehopOMLs2wEBrkDPpg_ho5U-GICYMtRzaF0">
 {robots}<link rel="canonical" href="{canon}">
 <meta property="og:type" content="{'article' if extra else 'website'}">
 <meta property="og:site_name" content="{SITE_NAME}">
